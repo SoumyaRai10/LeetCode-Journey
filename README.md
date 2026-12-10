@@ -19,5 +19,6 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1045-customers-who-bought-all-products](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1045-customers-who-bought-all-products/) | Medium |
+| [1667-fix-names-in-a-table](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1667-fix-names-in-a-table/) | Easy |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1731-the-number-of-employees-which-report-to-each-employee/) | Easy |
 <!---LeetCode Topics End-->
