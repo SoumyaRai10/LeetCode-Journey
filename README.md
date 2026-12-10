@@ -15,4 +15,8 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) | Hard |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1731-the-number-of-employees-which-report-to-each-employee/) | Easy |
 <!---LeetCode Topics End-->
