@@ -22,4 +22,5 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | [1527-patients-with-a-condition](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1527-patients-with-a-condition/) | Easy |
 | [1667-fix-names-in-a-table](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1667-fix-names-in-a-table/) | Easy |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1731-the-number-of-employees-which-report-to-each-employee/) | Easy |
+| [1789-primary-department-for-each-employee](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1789-primary-department-for-each-employee/) | Easy |
 <!---LeetCode Topics End-->
