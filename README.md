@@ -18,6 +18,7 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0196-delete-duplicate-emails](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0196-delete-duplicate-emails/) | Easy |
 | [0610-triangle-judgement](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0610-triangle-judgement/) | Easy |
 | [1045-customers-who-bought-all-products](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1045-customers-who-bought-all-products/) | Medium |
 | [1164-product-price-at-a-given-date](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1164-product-price-at-a-given-date/) | Medium |
