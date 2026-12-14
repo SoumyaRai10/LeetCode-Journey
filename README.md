@@ -22,6 +22,7 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | [0610-triangle-judgement](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0610-triangle-judgement/) | Easy |
 | [1045-customers-who-bought-all-products](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1045-customers-who-bought-all-products/) | Medium |
 | [1164-product-price-at-a-given-date](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1164-product-price-at-a-given-date/) | Medium |
+| [1327-list-the-products-ordered-in-a-period](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1327-list-the-products-ordered-in-a-period/) | Easy |
 | [1484-group-sold-products-by-the-date](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1484-group-sold-products-by-the-date/) | Easy |
 | [1527-patients-with-a-condition](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1527-patients-with-a-condition/) | Easy |
 | [1667-fix-names-in-a-table](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1667-fix-names-in-a-table/) | Easy |
