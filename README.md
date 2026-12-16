@@ -24,6 +24,7 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | [0626-exchange-seats](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0626-exchange-seats/) | Medium |
 | [1045-customers-who-bought-all-products](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1045-customers-who-bought-all-products/) | Medium |
 | [1164-product-price-at-a-given-date](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1164-product-price-at-a-given-date/) | Medium |
+| [1174-immediate-food-delivery-ii](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1174-immediate-food-delivery-ii/) | Medium |
 | [1193-monthly-transactions-i](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1193-monthly-transactions-i/) | Medium |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1327-list-the-products-ordered-in-a-period/) | Easy |
 | [1484-group-sold-products-by-the-date](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1484-group-sold-products-by-the-date/) | Easy |
