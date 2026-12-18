@@ -6,6 +6,7 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0009-palindrome-number](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0009-palindrome-number/) | Easy |
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
