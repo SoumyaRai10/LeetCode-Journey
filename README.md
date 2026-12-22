@@ -22,6 +22,7 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | [0176-second-highest-salary](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0176-second-highest-salary/) | Medium |
 | [0185-department-top-three-salaries](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0185-department-top-three-salaries/) | Hard |
 | [0196-delete-duplicate-emails](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0196-delete-duplicate-emails/) | Easy |
+| [0550-game-play-analysis-iv](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0550-game-play-analysis-iv/) | Medium |
 | [0585-investments-in-2016](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0585-investments-in-2016/) | Medium |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0602-friend-requests-ii-who-has-the-most-friends/) | Medium |
 | [0610-triangle-judgement](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0610-triangle-judgement/) | Easy |
