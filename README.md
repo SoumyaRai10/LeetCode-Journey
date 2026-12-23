@@ -7,6 +7,7 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0009-palindrome-number/) | Easy |
+| [0013-roman-to-integer](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0013-roman-to-integer/) | Easy |
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -43,4 +44,12 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1731-the-number-of-employees-which-report-to-each-employee/) | Easy |
 | [1789-primary-department-for-each-employee](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1789-primary-department-for-each-employee/) | Easy |
 | [1907-count-salary-categories](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1907-count-salary-categories/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0013-roman-to-integer](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0013-roman-to-integer/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0013-roman-to-integer](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0013-roman-to-integer/) | Easy |
 <!---LeetCode Topics End-->
