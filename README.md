@@ -7,6 +7,7 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0009-palindrome-number/) | Easy |
+| [0012-integer-to-roman](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0013-roman-to-integer/) | Easy |
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) | Hard |
 ## Dynamic Programming
@@ -47,9 +48,11 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0012-integer-to-roman](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0013-roman-to-integer/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0012-integer-to-roman](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0013-roman-to-integer/) | Easy |
 <!---LeetCode Topics End-->
