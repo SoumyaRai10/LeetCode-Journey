@@ -55,4 +55,13 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | ------- | ------- |
 | [0012-integer-to-roman](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0013-roman-to-integer/) | Easy |
+| [0014-longest-common-prefix](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0014-longest-common-prefix/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0014-longest-common-prefix/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
