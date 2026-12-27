@@ -62,8 +62,13 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0014-longest-common-prefix/) | Easy |
+| [0605-can-place-flowers](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0605-can-place-flowers/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0014-longest-common-prefix/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0605-can-place-flowers](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0605-can-place-flowers/) | Easy |
 <!---LeetCode Topics End-->
