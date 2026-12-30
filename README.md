@@ -35,6 +35,7 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | [0511-game-play-analysis-i](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0511-game-play-analysis-i/) | Easy |
 | [0550-game-play-analysis-iv](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0550-game-play-analysis-iv/) | Medium |
 | [0585-investments-in-2016](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0585-investments-in-2016/) | Medium |
+| [0586-customer-placing-the-largest-number-of-orders](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0602-friend-requests-ii-who-has-the-most-friends/) | Medium |
 | [0610-triangle-judgement](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0610-triangle-judgement/) | Easy |
 | [0626-exchange-seats](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0626-exchange-seats/) | Medium |
