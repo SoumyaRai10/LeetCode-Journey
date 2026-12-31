@@ -40,6 +40,7 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | [0607-sales-person](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0607-sales-person/) | Easy |
 | [0610-triangle-judgement](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0610-triangle-judgement/) | Easy |
 | [0626-exchange-seats](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0626-exchange-seats/) | Medium |
+| [0627-swap-sex-of-employees](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0627-swap-sex-of-employees/) | Easy |
 | [1045-customers-who-bought-all-products](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1045-customers-who-bought-all-products/) | Medium |
 | [1164-product-price-at-a-given-date](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1164-product-price-at-a-given-date/) | Medium |
 | [1174-immediate-food-delivery-ii](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1174-immediate-food-delivery-ii/) | Medium |
