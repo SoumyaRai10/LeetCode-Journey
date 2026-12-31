@@ -12,6 +12,7 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | [0172-factorial-trailing-zeroes](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0204-count-primes](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0204-count-primes/) | Medium |
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) | Hard |
+| [2523-closest-prime-numbers-in-range](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -91,16 +92,20 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0204-count-primes/) | Medium |
+| [2523-closest-prime-numbers-in-range](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
 ## Primality Test
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0204-count-primes/) | Medium |
+| [2523-closest-prime-numbers-in-range](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
 ## Sieve Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0204-count-primes/) | Medium |
+| [2523-closest-prime-numbers-in-range](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
 ## Prime Number Sieve
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0204-count-primes/) | Medium |
+| [2523-closest-prime-numbers-in-range](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/2523-closest-prime-numbers-in-range/) | Medium |
 <!---LeetCode Topics End-->
