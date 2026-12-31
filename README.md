@@ -9,6 +9,7 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | [0009-palindrome-number](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0009-palindrome-number/) | Easy |
 | [0012-integer-to-roman](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0013-roman-to-integer/) | Easy |
+| [0172-factorial-trailing-zeroes](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0204-count-primes](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0204-count-primes/) | Medium |
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) | Hard |
 ## Dynamic Programming
