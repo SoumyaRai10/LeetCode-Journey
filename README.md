@@ -9,6 +9,7 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | [0009-palindrome-number](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0009-palindrome-number/) | Easy |
 | [0012-integer-to-roman](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0013-roman-to-integer/) | Easy |
+| [0204-count-primes](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0204-count-primes/) | Medium |
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -71,6 +72,7 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0014-longest-common-prefix/) | Easy |
+| [0204-count-primes](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0204-count-primes/) | Medium |
 | [0605-can-place-flowers](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0605-can-place-flowers/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
@@ -80,4 +82,24 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0605-can-place-flowers](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0605-can-place-flowers/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0204-count-primes/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0204-count-primes/) | Medium |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0204-count-primes/) | Medium |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0204-count-primes/) | Medium |
+## Prime Number Sieve
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0204-count-primes/) | Medium |
 <!---LeetCode Topics End-->
