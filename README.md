@@ -41,6 +41,7 @@ My daily coding journey with LeetCode – practicing Data Structures and Algorit
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0602-friend-requests-ii-who-has-the-most-friends/) | Medium |
 | [0607-sales-person](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0607-sales-person/) | Easy |
+| [0608-tree-node](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0608-tree-node/) | Medium |
 | [0610-triangle-judgement](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0610-triangle-judgement/) | Easy |
 | [0626-exchange-seats](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0626-exchange-seats/) | Medium |
 | [0627-swap-sex-of-employees](https://github.com/SoumyaRai10/LeetCode-Journey/tree/main/0627-swap-sex-of-employees/) | Easy |
